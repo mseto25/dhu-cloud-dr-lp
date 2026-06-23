@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 198.43 113.39">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #dcdddd;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: #f7f8f8;
+      }
+
+      .cls-3 {
+        fill: #9fa0a0;
+      }
+
+      .cls-5 {
+        fill: none;
+        stroke: #5eb7e8;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+
+      .cls-4 {
+        fill: #efefef;
+      }
+    </style>
+  </defs>
+  <g>
+    <rect class="cls-3" x="74.09" y="10.98" width="52.93" height="91.42" rx="8.5" ry="8.5" transform="translate(-10 23.49) rotate(-12.7)"/>
+    <g>
+      <path class="cls-4" d="M85.45,85.26c.62,2.75,3.35,4.47,6.1,3.86l31.05-6.99c2.75-.62,4.47-3.35,3.86-6.1l-2.22-9.86-49.18-27.1,10.41,46.2Z"/>
+      <path class="cls-2" d="M107.28,14.12l-31.04,6.99c-2.75.62-4.47,3.35-3.86,6.1l2.67,11.85,49.18,27.1-10.86-48.18c-.62-2.75-3.35-4.47-6.1-3.86Z"/>
+    </g>
+    <rect class="cls-1" x="99.55" y="91.23" width="18.44" height="3.86" rx="1.93" ry="1.93" transform="translate(-17.82 26.18) rotate(-12.7)"/>
+  </g>
+  <g>
+    <g>
+      <line class="cls-5" x1="144.54" y1="56.26" x2="134.22" y2="53.02"/>
+      <line class="cls-5" x1="145.22" y1="40.43" x2="134.66" y2="42.78"/>
+      <line class="cls-5" x1="137.9" y1="26.38" x2="129.93" y2="33.69"/>
+    </g>
+    <g>
+      <line class="cls-5" x1="60.53" y1="74.95" x2="68.5" y2="67.63"/>
+      <line class="cls-5" x1="53.2" y1="60.9" x2="63.76" y2="58.55"/>
+      <line class="cls-5" x1="53.88" y1="45.06" x2="64.2" y2="48.31"/>
+    </g>
+  </g>
+</svg>

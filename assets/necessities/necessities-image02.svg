@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 198.43 113.39">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #cfd0d0;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: #6f6e6e;
+      }
+
+      .cls-3 {
+        fill: #95c7e6;
+      }
+
+      .cls-4 {
+        fill: #b7d9ee;
+      }
+
+      .cls-7 {
+        fill: #fff;
+        stroke: #f1f6f9;
+        stroke-miterlimit: 10;
+        stroke-width: 2.83px;
+      }
+
+      .cls-5 {
+        fill: #e1868d;
+      }
+
+      .cls-6 {
+        fill: #949495;
+      }
+    </style>
+  </defs>
+  <g>
+    <rect class="cls-1" x="95.14" y="11.38" width="72.99" height="90.62" rx="4.52" ry="4.52" transform="translate(11.06 -20.78) rotate(9.42)"/>
+    <g>
+      <rect class="cls-5" x="144.94" y="88.38" width="11.92" height="11.92" rx="1.51" ry="1.51" transform="translate(17.48 -23.43) rotate(9.42)"/>
+      <rect class="cls-6" x="106.14" y="38.8" width="15.76" height="3.21" rx="1.51" ry="1.51" transform="translate(8.15 -18.12) rotate(9.42)"/>
+      <rect class="cls-6" x="127.03" y="43.83" width="34.53" height="3.21" rx="1.51" ry="1.51" transform="translate(9.38 -23.01) rotate(9.42)"/>
+      <rect class="cls-6" x="149.78" y="20.63" width="15.76" height="3.21" rx="1.51" ry="1.51" transform="translate(309.56 69.99) rotate(-170.58)"/>
+      <rect class="cls-6" x="110.11" y="15.61" width="34.53" height="3.21" rx="1.51" ry="1.51" transform="translate(250.23 55.06) rotate(-170.58)"/>
+      <rect class="cls-6" x="104.69" y="47.5" width="15.76" height="3.21" rx="1.51" ry="1.51" transform="translate(9.56 -17.77) rotate(9.42)"/>
+      <rect class="cls-6" x="125.58" y="52.53" width="34.53" height="3.21" rx="1.51" ry="1.51" transform="translate(10.79 -22.66) rotate(9.42)"/>
+      <rect class="cls-6" x="107.41" y="56.54" width="11.57" height="3.21" rx="1.29" ry="1.29" transform="translate(11.05 -17.75) rotate(9.42)"/>
+      <rect class="cls-6" x="124.14" y="61.22" width="34.53" height="3.21" rx="1.51" ry="1.51" transform="translate(12.19 -22.3) rotate(9.42)"/>
+      <rect class="cls-6" x="108.21" y="65.42" width="9.31" height="3.21" rx="1.17" ry="1.17" transform="translate(12.5 -17.57) rotate(9.42)"/>
+      <rect class="cls-6" x="122.7" y="69.92" width="34.53" height="3.21" rx="1.51" ry="1.51" transform="translate(13.6 -21.95) rotate(9.42)"/>
+      <rect class="cls-6" x="99.3" y="79.88" width="12.15" height="3.21" rx="1.51" ry="1.51" transform="translate(14.76 -16.15) rotate(9.42)"/>
+      <rect class="cls-6" x="115.27" y="83.28" width="21.12" height="3.21" rx="1.51" ry="1.51" transform="translate(15.59 -19.45) rotate(9.42)"/>
+      <rect class="cls-6" x="98.2" y="86.46" width="12.15" height="3.21" rx="1.51" ry="1.51" transform="translate(15.82 -15.88) rotate(9.42)"/>
+      <rect class="cls-6" x="114.18" y="89.86" width="21.12" height="3.21" rx="1.51" ry="1.51" transform="translate(16.66 -19.19) rotate(9.42)"/>
+    </g>
+    <g>
+      <rect class="cls-6" x="120.67" y="25.91" width="5.8" height="5.8" rx="1.51" ry="1.51" transform="translate(6.38 -19.84) rotate(9.42)"/>
+      <rect class="cls-6" x="128.9" y="27.27" width="5.8" height="5.8" rx="1.51" ry="1.51" transform="translate(6.72 -21.17) rotate(9.42)"/>
+      <rect class="cls-6" x="137.13" y="28.64" width="5.8" height="5.8" rx="1.51" ry="1.51" transform="translate(7.05 -22.5) rotate(9.42)"/>
+      <rect class="cls-6" x="145.36" y="30" width="5.8" height="5.8" rx="1.51" ry="1.51" transform="translate(7.39 -23.83) rotate(9.42)"/>
+    </g>
+  </g>
+  <path class="cls-7" d="M103.9,67.67l-2.6-13.77-5-26.52c-.26-1.39-1.6-2.31-2.99-2.04l-67.16,12.66c-1.39.26-2.31,1.6-2.04,2.99l4.93,26.15,2.67,14.15c.26,1.39,1.6,2.31,2.99,2.04l67.16-12.66c1.39-.26,2.31-1.6,2.04-2.99Z"/>
+  <g>
+    <g>
+      <path class="cls-4" d="M29.03,67.13l2.67,14.15c.26,1.39,1.6,2.31,2.99,2.04l67.16-12.66c1.39-.26,2.31-1.6,2.04-2.99l-2.6-13.77c-10.95,4.43-22.49,7.86-34.54,10.13-12.69,2.39-25.32,3.39-37.73,3.11Z"/>
+      <path class="cls-3" d="M93.31,25.33l-67.16,12.66c-1.39.26-2.31,1.6-2.04,2.99l4.93,26.15c12.41.28,25.04-.71,37.73-3.11,12.05-2.27,23.59-5.69,34.54-10.13l-5-26.52c-.26-1.39-1.6-2.31-2.99-2.04Z"/>
+    </g>
+    <g>
+      <g>
+        <path class="cls-2" d="M89.22,46.55l.48,2.52-2.52.48-.48-2.52,2.52-.48M89.89,45.56l-4.19.79.79,4.19,4.19-.79-.79-4.19h0Z"/>
+        <path class="cls-2" d="M90.38,52.83l.48,2.52-2.52.48-.48-2.52,2.52-.48M91.06,51.84l-4.19.79.79,4.19,4.19-.79-.79-4.19h0Z"/>
+        <path class="cls-2" d="M95.48,45.37l.48,2.52-2.52.48-.48-2.52,2.52-.48M96.15,44.38l-4.19.79.79,4.19,4.19-.79-.79-4.19h0Z"/>
+        <polygon class="cls-2" points="90.92 45.37 89.87 45.56 90.07 46.61 91.12 46.41 90.92 45.37 90.92 45.37"/>
+        <polygon class="cls-2" points="91.12 46.41 90.07 46.61 90.27 47.66 91.31 47.46 91.12 46.41 91.12 46.41"/>
+        <polygon class="cls-2" points="91.51 48.5 90.47 48.7 90.66 49.75 91.71 49.55 91.51 48.5 91.51 48.5"/>
+        <polygon class="cls-2" points="91.71 49.55 90.66 49.75 90.86 50.79 91.91 50.6 91.71 49.55 91.71 49.55"/>
+        <polygon class="cls-2" points="91.91 50.6 90.86 50.79 91.06 51.84 92.1 51.64 91.91 50.6 91.91 50.6"/>
+        <polygon class="cls-2" points="92.16 46.21 91.12 46.41 91.31 47.46 92.36 47.26 92.16 46.21 92.16 46.21"/>
+        <polygon class="cls-2" points="92.36 47.26 91.31 47.46 91.51 48.5 92.56 48.31 92.36 47.26 92.36 47.26"/>
+        <polygon class="cls-2" points="92.76 49.35 91.71 49.55 91.91 50.6 92.95 50.4 92.76 49.35 92.76 49.35"/>
+        <polygon class="cls-2" points="93.8 49.16 92.76 49.35 92.95 50.4 94 50.2 93.8 49.16 93.8 49.16"/>
+        <polygon class="cls-2" points="94 50.2 92.95 50.4 93.15 51.45 94.2 51.25 94 50.2 94 50.2"/>
+        <polygon class="cls-2" points="95.04 50.01 94 50.2 94.2 51.25 95.24 51.05 95.04 50.01 95.04 50.01"/>
+        <polygon class="cls-2" points="95.89 48.76 94.85 48.96 95.04 50.01 96.09 49.81 95.89 48.76 95.89 48.76"/>
+        <polygon class="cls-2" points="96.94 48.56 95.89 48.76 96.09 49.81 97.14 49.61 96.94 48.56 96.94 48.56"/>
+        <polygon class="cls-2" points="92.1 51.64 91.06 51.84 91.25 52.89 92.3 52.69 92.1 51.64 92.1 51.64"/>
+        <polygon class="cls-2" points="93.35 52.49 92.3 52.69 92.5 53.74 93.54 53.54 93.35 52.49 93.35 52.49"/>
+        <polygon class="cls-2" points="94.2 51.25 93.15 51.45 93.35 52.49 94.39 52.3 94.2 51.25 94.2 51.25"/>
+        <polygon class="cls-2" points="95.24 51.05 94.2 51.25 94.39 52.3 95.44 52.1 95.24 51.05 95.24 51.05"/>
+        <polygon class="cls-2" points="95.44 52.1 94.39 52.3 94.59 53.34 95.64 53.14 95.44 52.1 95.44 52.1"/>
+        <polygon class="cls-2" points="96.49 51.9 95.44 52.1 95.64 53.14 96.68 52.95 96.49 51.9 96.49 51.9"/>
+        <polygon class="cls-2" points="97.33 50.66 96.29 50.85 96.49 51.9 97.53 51.7 97.33 50.66 97.33 50.66"/>
+        <polygon class="cls-2" points="97.53 51.7 96.49 51.9 96.68 52.95 97.73 52.75 97.53 51.7 97.53 51.7"/>
+        <polygon class="cls-2" points="92.5 53.74 91.45 53.93 91.65 54.98 92.69 54.78 92.5 53.74 92.5 53.74"/>
+        <polygon class="cls-2" points="93.74 54.59 92.69 54.78 92.89 55.83 93.94 55.63 93.74 54.59 93.74 54.59"/>
+        <polygon class="cls-2" points="94.59 53.34 93.54 53.54 93.74 54.59 94.79 54.39 94.59 53.34 94.59 53.34"/>
+        <polygon class="cls-2" points="94.79 54.39 93.74 54.59 93.94 55.63 94.98 55.43 94.79 54.39 94.79 54.39"/>
+        <polygon class="cls-2" points="95.64 53.14 94.59 53.34 94.79 54.39 95.83 54.19 95.64 53.14 95.64 53.14"/>
+        <polygon class="cls-2" points="96.68 52.95 95.64 53.14 95.83 54.19 96.88 53.99 96.68 52.95 96.68 52.95"/>
+        <polygon class="cls-2" points="96.88 53.99 95.83 54.19 96.03 55.24 97.08 55.04 96.88 53.99 96.88 53.99"/>
+        <polygon class="cls-2" points="97.93 53.8 96.88 53.99 97.08 55.04 98.12 54.84 97.93 53.8 97.93 53.8"/>
+        <polygon class="cls-2" points="89.81 50.99 88.77 51.19 88.97 52.23 90.01 52.04 89.81 50.99 89.81 50.99"/>
+        <polygon class="cls-2" points="87.53 50.34 86.48 50.54 86.68 51.58 87.72 51.39 87.53 50.34 87.53 50.34"/>
+        <polygon class="cls-2" points="88.57 50.14 87.53 50.34 87.72 51.39 88.77 51.19 88.57 50.14 88.57 50.14"/>
+        <polygon class="cls-2" points="88.77 51.19 87.72 51.39 87.92 52.43 88.97 52.23 88.77 51.19 88.77 51.19"/>
+        <polygon class="cls-2" points="88.83 47.12 87.27 47.41 87.56 48.97 89.12 48.68 88.83 47.12 88.83 47.12"/>
+        <polygon class="cls-2" points="89.99 53.4 88.43 53.69 88.73 55.25 90.29 54.96 89.99 53.4 89.99 53.4"/>
+        <polygon class="cls-2" points="95.09 45.94 93.53 46.23 93.82 47.79 95.38 47.5 95.09 45.94 95.09 45.94"/>
+      </g>
+      <rect class="cls-5" x="91.19" y="59.98" width="9.51" height="9.51" rx="1.2" ry="1.2" transform="translate(-10.33 18.89) rotate(-10.67)"/>
+      <rect class="cls-6" x="27.39" y="39.16" width="18.02" height="9.64" rx="1.2" ry="1.2" transform="translate(-7.52 7.5) rotate(-10.67)"/>
+      <rect class="cls-6" x="30.61" y="55.46" width="12.49" height="2.56" rx="1.2" ry="1.2" transform="translate(-9.87 7.81) rotate(-10.67)"/>
+      <rect class="cls-6" x="31.71" y="61.27" width="12.49" height="2.56" rx="1.2" ry="1.2" transform="translate(-10.93 8.11) rotate(-10.67)"/>
+      <rect class="cls-6" x="48.29" y="50.85" width="26.13" height="2.56" rx="1.2" ry="1.2" transform="translate(-8.59 12.27) rotate(-10.67)"/>
+      <rect class="cls-6" x="49.39" y="56.65" width="26.13" height="2.56" rx="1.2" ry="1.2" transform="translate(-9.65 12.57) rotate(-10.67)"/>
+      <rect class="cls-6" x="33.64" y="71.54" width="12.49" height="2.56" rx="1.2" ry="1.2" transform="translate(-12.8 8.65) rotate(-10.67)"/>
+      <rect class="cls-6" x="34.58" y="76.5" width="12.49" height="2.56" rx="1.2" ry="1.2" transform="translate(-13.7 8.91) rotate(-10.67)"/>
+      <rect class="cls-6" x="51.3" y="66.68" width="28.76" height="2.56" rx="1.2" ry="1.2" transform="translate(-11.45 13.34) rotate(-10.67)"/>
+      <rect class="cls-6" x="52.2" y="71.3" width="32.44" height="2.56" rx="1.2" ry="1.2" transform="translate(-12.26 13.93) rotate(-10.67)"/>
+      <rect class="cls-6" x="49.92" y="39.52" width="31.64" height="2.56" rx="1.2" ry="1.2" transform="translate(-6.42 12.88) rotate(-10.67)"/>
+      <rect class="cls-6" x="48.88" y="33.34" width="45.35" height="2.56" rx="1.2" ry="1.2" transform="translate(-5.17 13.85) rotate(-10.67)"/>
+    </g>
+  </g>
+</svg>

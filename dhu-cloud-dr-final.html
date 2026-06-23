@@ -1,0 +1,1272 @@
+<html lang="ja"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DHU生・教職員向けオンライン診療サービス</title>
+  <style>
+    :root {
+      --blue: #5EB7E8;
+      --blue-dark: #238FBD;
+      --blue-soft: #EAF7FD;
+      --blue-pale: #F1F0EE;
+      --yellow: #FFE36A;
+      --yellow-soft: #FFF9D9;
+      --green: #52B8BA;
+      --ink: #2C2C2C;
+      --muted: #6D7C83;
+      --line: #D6EAF3;
+      --danger: #D86A6A;
+      --white: #fff;
+      --shadow: 0 14px 34px rgba(94, 183, 232, .14);
+      --shadow-strong: 0 18px 48px rgba(94, 183, 232, .18);
+      --radius: 8px;
+      --max: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "YuGothic", sans-serif;
+      line-height: 1.8;
+      background: var(--blue-pale);
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .page {
+      overflow: hidden;
+    }
+
+    .container {
+      width: min(100% - 32px, var(--max));
+      margin: 0 auto;
+    }
+
+    .section {
+      position: relative;
+      padding: 64px 0;
+      overflow: hidden;
+      background:
+        linear-gradient(90deg, rgba(94, 183, 232, .045) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(94, 183, 232, .045) 1px, transparent 1px),
+        var(--white);
+      background-size: 48px 48px, 48px 48px, auto;
+    }
+
+    .section--soft {
+      background:
+        linear-gradient(90deg, rgba(94, 183, 232, .08) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(94, 183, 232, .08) 1px, transparent 1px),
+        linear-gradient(180deg, #F7FBFC 0%, var(--blue-pale) 100%);
+      background-size: 44px 44px, 44px 44px, auto;
+    }
+
+    .section--blue {
+      background:
+        linear-gradient(90deg, rgba(255, 255, 255, .72) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(255, 255, 255, .72) 1px, transparent 1px),
+        linear-gradient(180deg, #EAF7FD 0%, #F7FCFE 100%);
+      background-size: 46px 46px, 46px 46px, auto;
+    }
+
+    .section--white {
+      background: var(--white);
+    }
+
+    .section--wash {
+      background:
+        linear-gradient(90deg, rgba(94, 183, 232, .06) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(94, 183, 232, .06) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(255, 255, 255, .92) 0%, rgba(234, 247, 253, .72) 100%);
+      background-size: 48px 48px, 48px 48px, auto;
+    }
+
+    .section--paper {
+      background:
+        linear-gradient(90deg, rgba(109, 124, 131, .055) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(109, 124, 131, .055) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(241, 240, 238, .95) 0%, rgba(255, 255, 255, .94) 100%);
+      background-size: 46px 46px, 46px 46px, auto;
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--blue);
+      font-size: 13px;
+      font-family: "Roboto", "Noto Sans JP", sans-serif;
+      font-weight: 800;
+      letter-spacing: 0;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    .section-title {
+      max-width: 920px;
+      margin: 0;
+      margin-inline: auto;
+      font-size: clamp(28px, 6vw, 44px);
+      line-height: 1.35;
+      color: var(--ink);
+      text-align: center;
+    }
+
+    .section-lead {
+      max-width: 760px;
+      margin: 18px auto 0;
+      color: var(--muted);
+      font-size: 16px;
+      text-align: center;
+    }
+
+    .notice-label {
+      display: flex;
+      width: fit-content;
+      align-items: center;
+      gap: 8px;
+      margin: 0 auto 14px;
+      padding: 7px 14px;
+      border: 1px solid rgba(94, 183, 232, .38);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .88);
+      color: var(--blue-dark);
+      font-size: 13px;
+      font-weight: 900;
+      line-height: 1.35;
+      box-shadow: 0 8px 22px rgba(94, 183, 232, .1);
+    }
+
+    .notice-label::before {
+      width: 10px;
+      height: 10px;
+      border: 2px solid currentColor;
+      border-radius: 50%;
+      background: var(--yellow);
+      content: "";
+    }
+
+    .title-rule {
+      width: 2px;
+      height: 48px;
+      margin: 24px auto 40px;
+      background: #BFC8CC;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 56px;
+      padding: 14px 24px;
+      border: 0;
+      border-radius: var(--radius);
+      background: var(--yellow);
+      box-shadow: 0 10px 22px rgba(216, 184, 45, .22);
+      color: var(--ink);
+      font-weight: 800;
+      line-height: 1.45;
+      text-decoration: none;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .btn:hover {
+      box-shadow: 0 14px 28px rgba(216, 184, 45, .3);
+      transform: translateY(-1px);
+    }
+
+    .btn:focus-visible {
+      outline: 3px solid rgba(94, 183, 232, .35);
+      outline-offset: 3px;
+    }
+
+    .btn--blue {
+      background: var(--blue);
+      box-shadow: 0 10px 22px rgba(94, 183, 232, .24);
+      color: var(--white);
+    }
+
+    .note {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .badge-row,
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .badge,
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--blue-soft);
+      color: var(--blue-dark);
+      font-size: 13px;
+      font-weight: 800;
+      line-height: 1.4;
+    }
+
+    .badge--yellow {
+      background: var(--yellow);
+      color: #42360a;
+    }
+
+    .tagline {
+      color: var(--blue-dark);
+      font-size: 12px;
+      font-weight: 800;
+      line-height: 1.4;
+    }
+
+    .hero__copy .tagline {
+      color: var(--blue-dark);
+      font-size: 13px;
+      font-weight: 900;
+    }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid rgba(216, 232, 239, .85);
+      background: rgba(255, 255, 255, .94);
+      backdrop-filter: blur(12px);
+    }
+
+    .header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 64px;
+      gap: 16px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      line-height: 1.2;
+      text-decoration: none;
+    }
+
+    .logo-symbol {
+      width: 32px;
+      height: 32px;
+      color: var(--blue);
+    }
+
+    .logo-word {
+      display: block;
+      color: var(--ink);
+      font-family: "Roboto", "Noto Sans JP", sans-serif;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 0;
+      line-height: 1;
+    }
+
+    .logo-word span {
+      color: var(--blue);
+    }
+
+    .logo-sub {
+      display: block;
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .header__cta {
+      display: none;
+    }
+
+    .hero {
+      padding: 48px 0 58px;
+      background:
+        linear-gradient(90deg, rgba(94, 183, 232, .055) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(94, 183, 232, .055) 1px, transparent 1px),
+        linear-gradient(135deg, rgba(241, 240, 238, .96), rgba(255, 255, 255, .98) 68%),
+        radial-gradient(circle at 86% 10%, rgba(94, 183, 232, .18), transparent 34%);
+      background-size: 48px 48px, 48px 48px, auto, auto;
+    }
+
+    .hero__grid {
+      display: grid;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .hero__copy {
+      min-width: 0;
+    }
+
+    .hero__copy h1 {
+      margin: 18px 0 16px;
+      max-width: 780px;
+      font-size: clamp(34px, 4.2vw, 48px);
+      line-height: 1.18;
+      letter-spacing: 0;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+
+    .hero-title-line {
+      display: block;
+    }
+
+    .hero-title-break {
+      display: block;
+    }
+
+    .hero__copy p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .hero__sub {
+      margin-top: 14px;
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .hero__actions {
+      display: grid;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .hero__visual {
+      position: relative;
+      min-height: 0;
+    }
+
+    .hero__visual::before {
+      content: none;
+    }
+
+    .visual-card {
+      position: static;
+      max-width: 560px;
+      margin: 14px auto 0;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+      box-shadow: none;
+      text-align: center;
+    }
+
+    .visual-card strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 17px;
+      line-height: 1.45;
+    }
+
+    .visual-card span {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .hero-illustration {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      object-position: center;
+      margin-top: 0;
+      border-radius: 0;
+    }
+
+    .grid {
+      display: grid;
+      gap: 16px;
+    }
+
+    .grid--2,
+    .grid--3,
+    .grid--4 {
+      grid-template-columns: 1fr;
+    }
+
+    .card {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: 0 8px 24px rgba(94, 183, 232, .08);
+    }
+
+    .card--flat {
+      box-shadow: none;
+    }
+
+    .card__body {
+      padding: 20px;
+    }
+
+    .use-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      min-height: 96px;
+      padding: 18px;
+    }
+
+    .mini-icon {
+      display: grid;
+      flex: 0 0 auto;
+      width: 42px;
+      height: 42px;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--blue-soft);
+      color: var(--blue-dark);
+      font-size: 12px;
+      font-weight: 900;
+      line-height: 1;
+    }
+
+    .icon-sprite {
+      position: absolute;
+      width: 0;
+      height: 0;
+      overflow: hidden;
+    }
+
+    .use-icon {
+      display: grid;
+      flex: 0 0 auto;
+      width: 58px;
+      height: 58px;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--blue-soft);
+      color: var(--blue-dark);
+    }
+
+    .use-icon svg {
+      width: 30px;
+      height: 30px;
+      stroke: currentColor;
+      stroke-width: 2.4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+
+    .use-card h3,
+    .feature-card h3,
+    .faq h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      line-height: 1.45;
+    }
+
+    .use-card p,
+    .feature-card p,
+    .faq p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .compare {
+      display: grid;
+      gap: 16px;
+    }
+
+    .compare-card {
+      padding: 22px;
+      border-top: 6px solid var(--blue);
+    }
+
+    .compare-card--alert {
+      border-top-color: var(--danger);
+    }
+
+    .list {
+      display: grid;
+      gap: 8px;
+      margin: 18px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .list li {
+      position: relative;
+      padding-left: 18px;
+      color: var(--ink);
+      font-weight: 700;
+      line-height: 1.6;
+    }
+
+    .list li::before {
+      position: absolute;
+      top: .72em;
+      left: 0;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--blue);
+      content: "";
+    }
+
+    .compare-card--alert .list li::before {
+      background: var(--danger);
+    }
+
+    .flow {
+      display: grid;
+      gap: 20px;
+    }
+
+    .flow-step {
+      position: relative;
+      padding: 24px 20px;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .step-number {
+      position: absolute;
+      top: 12px;
+      right: 18px;
+      color: var(--blue);
+      font-size: 54px;
+      font-weight: 900;
+      line-height: 1;
+      opacity: .26;
+    }
+
+    .flow-step h3 {
+      margin: 14px 0 8px;
+      font-size: 20px;
+      line-height: 1.35;
+    }
+
+    .flow-step p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .flow-image {
+      display: block;
+      width: min(132px, 64%);
+      aspect-ratio: 1;
+      margin: 6px auto 0;
+      object-fit: contain;
+    }
+
+    .flow-cta,
+    .final-cta {
+      margin-top: 32px;
+      text-align: center;
+    }
+
+    .final-cta {
+      margin-top: 0;
+    }
+
+    .final-cta__grid {
+      display: grid;
+      gap: 28px;
+      align-items: center;
+      text-align: left;
+    }
+
+    .final-cta__copy .section-title,
+    .final-cta__copy .section-lead {
+      margin-inline: 0;
+      text-align: left;
+    }
+
+    .final-cta__image {
+      display: block;
+      width: 100%;
+      max-height: 360px;
+      object-fit: contain;
+      object-position: center;
+    }
+
+    .illust {
+      display: grid;
+      min-height: 188px;
+      place-items: center;
+      border-radius: var(--radius) var(--radius) 0 0;
+      background: var(--blue-soft);
+    }
+
+    .illust svg {
+      width: min(70%, 240px);
+      height: 156px;
+    }
+
+    .receive-image {
+      display: block;
+      width: min(82%, 280px);
+      height: 156px;
+      object-fit: contain;
+    }
+
+    .necessity-card .illust {
+      min-height: 210px;
+    }
+
+    .necessity-image {
+      display: block;
+      width: min(78%, 250px);
+      height: 150px;
+      object-fit: contain;
+    }
+
+    .necessity-card .card__body {
+      min-height: 172px;
+    }
+
+    .necessity-card h3,
+    .receive-card h3 {
+      margin: 0 0 8px;
+      font-size: 19px;
+      line-height: 1.45;
+    }
+
+    .card__body p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .card__body p + p {
+      margin-top: 8px;
+    }
+
+    .label-bar {
+      display: grid;
+      min-height: 58px;
+      place-items: center;
+      padding: 10px 16px;
+      background: var(--blue);
+      color: var(--white);
+      font-size: 19px;
+      font-weight: 900;
+      line-height: 1.4;
+      text-align: center;
+    }
+
+    .feature-card {
+      padding: 20px;
+    }
+
+    .feature-card strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--blue-dark);
+      font-size: 13px;
+    }
+
+    .discount {
+      display: grid;
+      gap: 20px;
+      align-items: center;
+      padding: 24px;
+      border: 2px solid var(--blue);
+      border-radius: var(--radius);
+      background: var(--blue-soft);
+    }
+
+    .discount__content {
+      display: grid;
+      gap: 18px;
+    }
+
+    .discount__price {
+      display: grid;
+      min-height: 148px;
+      place-items: center;
+      border-radius: var(--radius);
+      background: var(--white);
+      text-align: center;
+    }
+
+    .discount__price span {
+      display: block;
+      color: var(--blue-dark);
+      font-size: 15px;
+      font-weight: 900;
+    }
+
+    .discount__price strong {
+      display: block;
+      color: #2b2b2b;
+      font-size: clamp(40px, 5vw, 54px);
+      line-height: 1.1;
+      white-space: nowrap;
+    }
+
+    .discount__price small {
+      display: block;
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .discount-lead {
+      margin: 0;
+      color: var(--ink);
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.9;
+    }
+
+    .info-row {
+      display: grid;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .info-item {
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+    }
+
+    .info-item dt {
+      color: var(--blue-dark);
+      font-size: 13px;
+      font-weight: 900;
+    }
+
+    .info-item dd {
+      margin: 3px 0 0;
+      font-weight: 800;
+      line-height: 1.5;
+    }
+
+    .faq {
+      padding: 20px;
+    }
+
+    .hours {
+      display: grid;
+      gap: 12px;
+    }
+
+    .hours__item {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px;
+      border-radius: var(--radius);
+      background: var(--blue-soft);
+      font-weight: 900;
+    }
+
+    .footer {
+      padding: 22px 0 96px;
+      border-top: 1px solid var(--line);
+      background: var(--white);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .footer p {
+      margin: 0;
+    }
+
+    .fixed-cta {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      z-index: 30;
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      border-top: 1px solid rgba(216, 232, 239, .9);
+      background: rgba(255, 255, 255, .96);
+      backdrop-filter: blur(10px);
+    }
+
+    .fixed-cta .btn {
+      width: 100%;
+    }
+
+    @media (min-width: 760px) {
+      .section {
+        padding: 84px 0;
+      }
+
+      .header__cta {
+        display: inline-flex;
+        min-height: 44px;
+        padding: 8px 18px;
+        font-size: 14px;
+      }
+
+      .hero {
+        padding: 78px 0 86px;
+      }
+
+      .hero__grid {
+        grid-template-columns: minmax(0, .88fr) minmax(460px, 1.12fr);
+        gap: 64px;
+      }
+
+      .hero__actions {
+        display: flex;
+        align-items: center;
+      }
+
+      .grid--2,
+      .compare {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .grid--3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .grid--4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .flow {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .flow-step {
+        min-height: 300px;
+      }
+
+      .discount {
+        grid-template-columns: 280px 1fr;
+        padding: 34px;
+      }
+
+      .info-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .discount .info-row {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .fixed-cta {
+        display: none;
+      }
+
+      .final-cta__grid {
+        grid-template-columns: minmax(0, .88fr) minmax(360px, 1.12fr);
+      }
+
+      .footer {
+        padding-bottom: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <svg class="icon-sprite" aria-hidden="true" focusable="false">
+      <symbol id="icon-cold" viewBox="0 0 32 32">
+        <path d="M11 9c-2.6 1.5-4.2 4.1-4.2 7.2 0 4.8 3.8 8.8 9.2 8.8s9.2-4 9.2-8.8c0-3.1-1.6-5.7-4.2-7.2"></path>
+        <path d="M12 8c0-2 1.7-3.6 4-3.6s4 1.6 4 3.6"></path>
+        <path d="M11.2 15.4h.1M20.7 15.4h.1"></path>
+        <path d="M12.8 20c1.9 1.2 4.5 1.2 6.4 0"></path>
+        <path d="M4.5 8.5l3 2M27.5 8.5l-3 2"></path>
+      </symbol>
+      <symbol id="icon-fever" viewBox="0 0 32 32">
+        <path d="M13 18.8V7.5a3 3 0 0 1 6 0v11.3a6 6 0 1 1-6 0Z"></path>
+        <path d="M16 21.2v-7.8"></path>
+        <path d="M22.5 7h3M22.5 12h3M22.5 17h3"></path>
+      </symbol>
+      <symbol id="icon-pollen" viewBox="0 0 32 32">
+        <circle cx="16" cy="16" r="3.2"></circle>
+        <path d="M16 3.8c2.3 3.4 2.3 5.9 0 7.4-2.3-1.5-2.3-4 0-7.4ZM16 28.2c-2.3-3.4-2.3-5.9 0-7.4 2.3 1.5 2.3 4 0 7.4ZM3.8 16c3.4-2.3 5.9-2.3 7.4 0-1.5 2.3-4 2.3-7.4 0ZM28.2 16c-3.4 2.3-5.9 2.3-7.4 0 1.5-2.3 4-2.3 7.4 0Z"></path>
+        <path d="M7.4 7.4c4 .8 5.8 2.6 5.2 5.2-2.6.6-4.4-1.2-5.2-5.2ZM24.6 24.6c-4-.8-5.8-2.6-5.2-5.2 2.6-.6 4.4 1.2 5.2 5.2ZM24.6 7.4c-.8 4-2.6 5.8-5.2 5.2-.6-2.6 1.2-4.4 5.2-5.2ZM7.4 24.6c.8-4 2.6-5.8 5.2-5.2.6 2.6-1.2 4.4-5.2 5.2Z"></path>
+      </symbol>
+      <symbol id="icon-pain" viewBox="0 0 32 32">
+        <path d="M16 4.5c-4.2 0-7.6 3.2-7.6 7.2 0 2.9 1.6 4.6 3.1 6.1 1.1 1.2 2.1 2.2 2.1 3.7h4.8c0-1.5 1-2.5 2.1-3.7 1.5-1.5 3.1-3.2 3.1-6.1 0-4-3.4-7.2-7.6-7.2Z"></path>
+        <path d="M13.8 25h4.4M14.5 28h3"></path>
+        <path d="M16 9.2v5.2M13.4 12h5.2"></path>
+      </symbol>
+      <symbol id="icon-time" viewBox="0 0 32 32">
+        <circle cx="16" cy="16" r="10.5"></circle>
+        <path d="M16 9.5V16l4.5 3"></path>
+        <path d="M5.2 6.2l3.1-2.6M26.8 6.2l-3.1-2.6"></path>
+      </symbol>
+      <symbol id="icon-break" viewBox="0 0 32 32">
+        <rect x="6" y="6.5" width="20" height="18.5" rx="3"></rect>
+        <path d="M10 11h12M10 15.5h8M10 20h5"></path>
+        <path d="M22.5 18.5l3.2 3.2M26 18.5l-3.2 3.2"></path>
+      </symbol>
+      <symbol id="icon-consult" viewBox="0 0 32 32">
+        <path d="M6.5 9.5A5.5 5.5 0 0 1 12 4h8a5.5 5.5 0 0 1 5.5 5.5v4A5.5 5.5 0 0 1 20 19h-3.5L10 24v-5A5.5 5.5 0 0 1 6.5 13.5v-4Z"></path>
+        <path d="M11.5 11.5h.1M16 11.5h.1M20.5 11.5h.1"></path>
+      </symbol>
+      <symbol id="icon-medicine" viewBox="0 0 32 32">
+        <path d="M10.2 18.8 18.8 10a4.6 4.6 0 1 1 6.5 6.5l-8.7 8.7a4.6 4.6 0 1 1-6.5-6.5Z"></path>
+        <path d="m14.5 14.5 6.9 6.9"></path>
+        <path d="M6.2 8.5h8M10.2 4.5v8"></path>
+      </symbol>
+    </svg>
+    <!-- Header / LP内の簡易導線 -->
+    <header class="header">
+      <div class="container header__inner">
+        <div class="logo" aria-label="Cloud Doctor for DHU">
+          <svg class="logo-symbol" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M24 7c4.1 0 7.4 3.3 7.4 7.4v2.2h2.2A7.4 7.4 0 1 1 33.6 31h-2.2v2.6a7.4 7.4 0 1 1-14.8 0V31h-2.2a7.4 7.4 0 1 1 0-14.8h2.2v-1.8C16.6 10.3 19.9 7 24 7Z" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linejoin="round"></path>
+          </svg>
+          <span>
+            <span class="logo-word">Cloud<span>Dr.</span></span>
+            <span class="logo-sub">DHUオンライン診療サービス案内</span>
+          </span>
+        </div>
+        <a class="btn header__cta" href="#">体調不良を今すぐ相談</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- 1. First View -->
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <div class="badge-row">
+              <span class="badge badge--yellow">DHU限定</span>
+              <span class="badge">システム利用料330円OFF</span>
+              <span class="badge">スマホですぐ受診</span>
+            </div>
+            <h1><span class="hero-title-line">スマホで医師に相談</span><span class="hero-title-line">“DHUの<span class="hero-title-break">オンライン保健室”</span></span></h1>
+            <p>体調が気になるけど、病院に行くほどか迷う時に。DHU生・教職員専用のオンライン診療で、スマホから医師に相談できます。</p>
+            <p class="hero__sub">風邪・発熱・花粉症・頭痛・腹痛など、日常の体調不良をオンラインで相談できます。</p>
+            <div class="hero__actions">
+              <a class="btn" href="#">体調不良を今すぐ相談</a>
+            </div>
+            
+          </div>
+          <div class="hero__visual" aria-label="医師とスマートフォン診療のイメージ">
+            <img class="hero-illustration" src="assets/top-visual.svg" alt="スマートフォン越しに医師へ相談するオンライン診療のイラスト">
+            <div class="visual-card">
+              <span>順番が来たらSMSでお知らせ。待ち時間は授業の合間や自宅で過ごせます。</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Usage Scenes -->
+      <section class="section">
+        <div class="container">
+          <div class="notice-label">保健室だより</div>
+          <p class="eyebrow">USE CASE</p>
+          <h2 class="section-title">病院に行くほどか迷う時も、まずはスマホで相談できます</h2>
+          <div class="title-rule"></div>
+          <div class="grid grid--3">
+            
+            <article class="card use-card"><span class="use-icon" aria-hidden="true"><svg><use href="#icon-fever"></use></svg></span><div><h3>発熱・のどの痛み</h3><p>つらさが続く時の相談に。</p></div></article>
+            <article class="card use-card"><span class="use-icon" aria-hidden="true"><svg><use href="#icon-pollen"></use></svg></span><div><h3>花粉症がつらい</h3><p>くしゃみ、鼻水、目のかゆみ。</p></div></article>
+            <article class="card use-card"><span class="use-icon" aria-hidden="true"><svg><use href="#icon-pain"></use></svg></span><div><h3>頭痛・腹痛がある</h3><p>日常の不調を相談できます。</p></div></article>
+            <article class="card use-card"><span class="use-icon" aria-hidden="true"><svg><use href="#icon-time"></use></svg></span><div><h3>病院に行く時間がない</h3><p>通学中や自宅でも受付可能。</p></div></article>
+            <article class="card use-card"><span class="use-icon" aria-hidden="true"><svg><use href="#icon-break"></use></svg></span><div><h3>授業や仕事の合間</h3><p>待ち時間はSMSのお知らせまで待機。</p></div></article>
+            
+            <article class="card use-card"><span class="use-icon" aria-hidden="true"><svg><use href="#icon-medicine"></use></svg></span><div><h3>薬について相談したい</h3><p>処方や受け取り方法も相談。</p></div></article>
+          </div>
+          <p class="note">症状によっては、医師が対面受診や救急受診を案内する場合があります。</p>
+        </div>
+      </section>
+
+      <!-- 3. Online / In-person Triage -->
+      <section class="section section--soft">
+        <div class="container">
+          <p class="eyebrow">TRIAGE</p>
+          <h2 class="section-title">オンラインで相談しやすい症状</h2>
+          <p class="section-lead">オンライン診療で相談できるか迷う時も、医師の判断で必要に応じた受診先を案内します。</p>
+          <div class="title-rule"></div>
+          <div class="compare">
+            <article class="card compare-card">
+              <h3>オンラインで相談しやすい症状</h3>
+              <ul class="list">
+                <li>風邪症状</li>
+                <li>発熱、のどの痛み、咳・鼻水</li>
+                <li>花粉症</li>
+                <li>胃腸症状、頭痛</li>
+                <li>皮膚のかゆみ</li>
+                <li>生活習慣や薬の相談</li>
+              </ul>
+            </article>
+            <article class="card compare-card compare-card--alert">
+              <h3>すぐに対面受診・救急相談が必要な症状</h3>
+              <ul class="list">
+                <li>意識がもうろうとしている</li>
+                <li>ろれつが回らない、急な麻痺やしびれ</li>
+                <li>強い胸痛、強い息苦しさ</li>
+                <li>吐血・下血</li>
+                <li>激しい頭痛、激しい腹痛</li>
+                <li>けいれん</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Features -->
+      <section class="section section--blue">
+        <div class="container">
+          <p class="eyebrow">SERVICE</p>
+          <h2 class="section-title">サービスの特徴</h2>
+          <div class="title-rule"></div>
+          <div class="grid grid--3">
+            <article class="card feature-card"><strong>SMARTPHONE</strong><h3>スマホで受診</h3><p>通学中・自宅・休憩中など、スマホから相談可能。</p></article>
+            <article class="card feature-card"><strong>TODAY</strong><h3>当日診療可能</h3><p>体調が気になる時に、早めに相談しやすい。診療状況により案内まで時間がかかる場合があります。</p></article>
+            <article class="card feature-card"><strong>LANGUAGE</strong><h3>86言語対応</h3><p>日本語が苦手でも安心して相談が可能です。</p></article>
+            <article class="card feature-card"><strong>MEDICINE</strong><h3>お薬の相談もOK</h3><p>必要に応じて処方や受け取り方法を相談可能。</p></article>
+            <article class="card feature-card"><strong>DHU ONLY</strong><h3>DHU限定・学割対象</h3><p>DHU生・教職員向けの専用案内として、期間中の利用料330円OFFの割引対象です。</p></article>
+            <article class="card feature-card"><strong>PRIVACY</strong><h3>プライバシーに配慮</h3><p>SSL暗号化・診療内容は医療機関の個人情報として取り扱われます。</p></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Flow -->
+      <section class="section section--wash">
+        <div class="container">
+          <p class="eyebrow">FLOW</p>
+          <h2 class="section-title">はじめてでも安心、利用の流れ</h2>
+          <p class="section-lead">QRコードの先では、いきなり診療が始まるのではなく、症状選択と問診から進みます。</p>
+          <div class="title-rule"></div>
+          <div class="flow">
+            <article class="card flow-step">
+              <div class="step-number">1</div>
+              <img class="flow-image" src="assets/flow/flow-image01.svg" alt="診療受付のイラスト">
+              <h3>診療受付</h3>
+              <p>近い症状を選び、いつから・どんな症状かなどの問診に回答します。</p>
+            </article>
+            <article class="card flow-step">
+              <div class="step-number">2</div>
+              <img class="flow-image" src="assets/flow/flow-image02.svg" alt="お呼び出しのイラスト">
+              <h3>お呼び出し</h3>
+              <p>診療までの待ち時間に必要情報を登録。順番が来たらSMSでお知らせします。</p>
+            </article>
+            <article class="card flow-step">
+              <div class="step-number">3</div>
+              <img class="flow-image" src="assets/flow/flow-image03.svg" alt="オンライン診療のイラスト">
+              <h3>オンライン診療</h3>
+              <p>医師とビデオ通話で診療。必要に応じて対面受診を案内される場合もあります。</p>
+            </article>
+            <article class="card flow-step">
+              <div class="step-number">4</div>
+              <img class="flow-image" src="assets/flow/flow-image04.svg" alt="薬の受け取りと支払いのイラスト">
+              <h3>薬の受け取り・支払い</h3>
+              <p>処方がある場合は、薬局受け取りまたは配送を選択。お支払い金額が確定します。</p>
+            </article>
+          </div>
+          <div class="flow-cta">
+            <a class="btn" href="#">まずは利用登録</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Necessities -->
+      <section class="section section--paper">
+        <div class="container">
+          <p class="eyebrow">NECESSITIES</p>
+          <h2 class="section-title">診療に必要なもの</h2>
+          <p class="section-lead">受付から決済まで、アプリをインストールすることなく利用できます。診療前に以下を手元に用意しておくとスムーズです。</p>
+          <div class="title-rule"></div>
+          <div class="grid grid--3">
+            <article class="card necessity-card">
+              <div class="illust">
+                <img class="necessity-image" src="assets/necessities/necessities-image01.svg" alt="スマートフォンのイラスト">
+              </div>
+              <div class="label-bar">スマートフォン</div>
+              <div class="card__body">
+                <h3>SMSを受け取れる携帯番号</h3>
+                <p>ビデオ通話URLなどの通知にSMSを利用します。受付から決済までスマホで進められます。</p>
+              </div>
+            </article>
+            <article class="card necessity-card">
+              <div class="illust">
+                <img class="necessity-image" src="assets/necessities/necessities-image02.svg" alt="保険証と医療証のイラスト">
+              </div>
+              <div class="label-bar">保険証・医療証</div>
+              <div class="card__body">
+                <h3>最新の証明書類</h3>
+                <p>保険証、マイナ保険証、資格確認書、医療証をお持ちの場合は最新のものをご準備ください。</p>
+              </div>
+            </article>
+            <article class="card necessity-card">
+              <div class="illust">
+                <img class="necessity-image" src="assets/necessities/necessities-image03.svg" alt="決済手段のイラスト">
+              </div>
+              <div class="label-bar">決済手段</div>
+              <div class="card__body">
+                <h3>カードまたは後払い</h3>
+                <p>クレジットカード、またはコンビニ後払いをご利用いただけます。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Discount -->
+      <section class="section section--wash">
+        <div class="container">
+          <p class="eyebrow">DHU DISCOUNT</p>
+          <h2 class="section-title">DHU限定の学割について</h2>
+          <div class="title-rule"></div>
+          <div class="discount">
+            <div class="discount__price">
+              <div>
+                <span>システム利用料</span>
+                <strong>330円OFF</strong>
+                
+              </div>
+            </div>
+            <div class="discount__content">
+              <p class="discount-lead">ポスターや案内のQRコードから受診受付を行うと、期間中【2026/07/01〜08/31】のシステム利用料が自動で割引されます。利用者側での申請や手続きは不要です。</p>
+              <dl class="info-row">
+                <div class="info-item"><dt>対象</dt><dd>DHU生・教職員</dd></div>
+                <div class="info-item"><dt>適用方法</dt><dd>QRコード経由で自動適用</dd></div>
+                <div class="info-item"><dt>対象条件</dt><dd>08/31(月)までの受診・決済完了分</dd></div>
+              </dl>
+              <p class="note">※QRコード経由での受診受付が対象です。診療費・薬代・配送料等は別途発生する場合があります。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Cost / Insurance -->
+      <section class="section section--soft">
+        <div class="container">
+          <p class="eyebrow">COST</p>
+          <h2 class="section-title">費用・保険証について</h2>
+          <p class="section-lead">お近くの病院にかかる場合と同じく、保険適用や各種医療制度をご利用いただけます。</p>
+          <div class="title-rule"></div>
+          <div class="grid grid--2">
+            <article class="card faq"><h3>保険証は使えますか？</h3><p>保険診療の対象となる場合、保険証情報の登録が必要になる場合があります。※要確認</p></article>
+            <article class="card faq"><h3>診療費はいくらかかりますか？</h3><p>診療費は診療後に確定します。詳細は受診受付時の案内をご確認ください。※要確認</p></article>
+            <article class="card faq"><h3>支払い方法は何がありますか？</h3><p>クレジットカード、またはコンビニ後払いを利用できる想定です。※要確認</p></article>
+            <article class="card faq"><h3>薬代や配送費は別途かかりますか？</h3><p>診療費・薬代・配送料等は別途発生する場合があります。</p></article>
+            <article class="card faq"><h3>学割は何に適用されますか？</h3><p>オンライン診療利用時のシステム利用料330円に適用されます。</p></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. Medicine Receive -->
+      <section class="section section--paper">
+        <div class="container">
+          <p class="eyebrow">HOW TO RECEIVE</p>
+          <h2 class="section-title">お薬が必要な場合も、受け取り方法を選べます</h2>
+          <div class="title-rule"></div>
+          <div class="grid grid--3">
+            <article class="card receive-card">
+              <div class="illust">
+                <img class="receive-image" src="assets/receive/receive-image01.svg" alt="薬局受け取りのイラスト">
+              </div>
+              <div class="label-bar">お近くの薬局で受け取り</div>
+              <div class="card__body"><p>指定された薬局でお薬を受け取っていただけます。</p></div>
+            </article>
+            <article class="card receive-card">
+              <div class="illust">
+                <img class="receive-image" src="assets/receive/receive-image02.svg" alt="即時配送のイラスト">
+              </div>
+              <div class="label-bar">Uberで受取※1</div>
+              <div class="card__body"><p><strong>参考配送料：1,650円（税込）※2</strong></p><p>Uberを利用して、1時間前後でお薬をお届けします。</p></div>
+            </article>
+            <article class="card receive-card">
+              <div class="illust">
+                <img class="receive-image" src="assets/receive/receive-image03.svg" alt="通常配送のイラスト">
+              </div>
+              <div class="label-bar">通常配送※1</div>
+              <div class="card__body"><p><strong>参考配送料：550円（税込）※3</strong></p><p>宅急便等でお薬をお届けします。日々飲まれているお薬など、お急ぎの受け取りではない場合に便利です。</p></div>
+            </article>
+          </div>
+          <p class="note">※1 クリニックからの処方箋発行後に、オンライン服薬指導が行われます。※2 配送距離や時間帯に応じて送料が変わります。配送先に応じた参考送料はお薬の受取方法の選択画面で確認いただけます。※3 薬のサイズ・種類・発送元薬局に応じて送料が異なります。</p>
+        </div>
+      </section>
+
+      <!-- 10. Hours / Target -->
+      <section class="section section--soft">
+        <div class="container">
+          <p class="eyebrow">HOURS</p>
+          <h2 class="section-title">診療時間・利用対象</h2>
+          <div class="title-rule"></div>
+          <div class="grid grid--2">
+            <article class="card card__body">
+              <h3>対象</h3>
+              <p>DHU生・教職員</p>
+              <p class="note">上記該当かつQRコード経由で受診受付されたすべての方</p>
+            </article>
+            <article class="card card__body">
+              <h3>診療時間</h3>
+              <div class="hours">
+                <div class="hours__item"><span>平日</span><span>9:00〜22:00</span></div>
+                <div class="hours__item"><span>土日祝</span><span>9:00〜18:00</span></div>
+              </div>
+              <p class="note">診療時間内にスマホから相談できます。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. FAQ -->
+      <section class="section">
+        <div class="container">
+          
+          <p class="eyebrow">FAQ</p>
+          <h2 class="section-title">よくあるご質問</h2>
+          <div class="title-rule"></div>
+          <div class="grid grid--2">
+            <article class="card faq"><h3>Q. 初診でも使えますか？</h3><p>A. 初診でも相談できる場合があります。症状や診療内容によっては、対面受診を案内される場合があります。※要確認</p></article>
+            <article class="card faq"><h3>Q. どんな症状なら相談できますか？</h3><p>A. 発熱、のどの痛み、花粉症、頭痛、腹痛、薬の相談など、日常的な体調不良について相談できます。</p></article>
+            <article class="card faq"><h3>Q. 学割はどうやって適用されますか？</h3><p>A. ポスターや案内のQRコードから受診受付を行うと、システム利用料330円OFFが自動適用されます。申請や手続きは不要です。</p></article>
+            <article class="card faq"><h3>Q. 薬は必ず処方されますか？</h3><p>A. お薬の処方有無や内容は、診察した医師の判断によります。服用中のお薬がある場合は、お薬手帳を用意しておくと診療がスムーズです。</p></article>
+            <article class="card faq"><h3>Q. 費用はどこまでかかりますか？</h3><p>A. 診療費、薬代、配送料、後払い手数料などが別途発生する場合があります。詳細は受付時・診療後の案内をご確認ください。</p></article>
+            <article class="card faq"><h3>Q. 診療内容は大学に知られますか？</h3><p>A. 診療内容は医療機関の個人情報として取り扱われます。大学への共有範囲は正式確認後に文言を調整してください。※要確認</p></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12. Final CTA -->
+      <section class="section section--blue">
+        <div class="container final-cta final-cta__grid">
+          <div class="final-cta__copy">
+            
+            <h2 class="section-title">体調が気になる時は、スマホで医師に相談を</h2>
+            <div class="flow-cta">
+              <a class="btn" href="#">体調不良を今すぐ相談</a>
+            </div>
+          </div>
+          <img class="final-cta__image" src="assets/scene02.png" alt="自宅でオンライン診療を利用するイラスト">
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container"></div>
+    </footer>
+
+    <div class="fixed-cta">
+      <a class="btn" href="#">体調不良を今すぐ相談</a>
+    </div>
+  </div>
+
+
+
+<div id="claude-ai"></div></body></html>
